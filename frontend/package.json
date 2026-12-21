@@ -2,7 +2,7 @@
   "name": "parrainage-projet",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://yepeleya.github.io/projet-parrainage",
+  "homepage": ".",
   "dependencies": {
     "@babel/plugin-proposal-private-property-in-object": "^7.21.11",
     "@babel/runtime": "^7.28.4",

@@ -6,11 +6,11 @@
     "optimize": true,
     "features": [
       "random-attribution",
-      "responsive-design", 
+      "responsive-design",
       "excel-import",
       "pdf-export",
-      "academic-emails",
-      "operation-history"
+      "operation-history",
+      "pdf-logo-signature"
     ]
   },
   "istc": {
@@ -22,21 +22,21 @@
         "domain": "eain"
       },
       {
-        "code": "ej", 
+        "code": "ej",
         "name": "EJ",
         "fullName": "École de Journalisme",
         "domain": "ej"
       },
       {
         "code": "epa",
-        "name": "EPA", 
+        "name": "EPA",
         "fullName": "École Production Audiovisuelle",
         "domain": "epa"
       },
       {
         "code": "epm",
         "name": "EPM",
-        "fullName": "École Publicité Marketing", 
+        "fullName": "École Publicité Marketing",
         "domain": "epm"
       },
       {
@@ -46,20 +46,19 @@
         "domain": "etta"
       }
     ],
-    "emailDomain": "istc.ac.ma",
     "branding": {
       "institution": "Institut des Sciences et Techniques de la Communication",
       "colors": {
         "primary": "#428bca",
-        "success": "#5cb85c", 
+        "success": "#5cb85c",
         "warning": "#f0ad4e",
         "danger": "#d9534f"
       }
     }
   },
   "deployment": {
-    "github_pages": "https://yepeleya.github.io/projet-parrainage/",
-    "repository": "https://github.com/yepeleya/projet-parrainage",
+    "github_pages": "https://yepeleya.github.io/projet-parrainage-aeistc/",
+    "repository": "https://github.com/yepeleya/projet-parrainage-aeistc",
     "auto_deploy": true,
     "build_command": "npm run build",
     "deploy_command": "npm run deploy"
@@ -67,7 +66,7 @@
   "performance": {
     "responsive_breakpoints": {
       "mobile_portrait": "≤479px",
-      "mobile_landscape": "480-767px", 
+      "mobile_landscape": "480-767px",
       "tablet": "768-1023px",
       "desktop": "1024-1439px",
       "large_screen": "≥1440px"
@@ -105,7 +104,6 @@
   "security": {
     "data_processing": "client_side_only",
     "file_validation": "excel_format_check",
-    "email_generation": "academic_domain_only", 
     "storage": "no_permanent_storage"
   }
 }

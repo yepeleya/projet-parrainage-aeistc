@@ -8,13 +8,13 @@ const App = () => {
         <div className="App">
             <ParrainageApp />
             <Toaster 
-                position="top-right"
+                position="top-center"
                 toastOptions={{
                     duration: 4000,
                     style: {
-                        background: '#333',
+                        background: '#111827',
                         color: '#fff',
-                        borderRadius: '8px',
+                        borderRadius: '12px',
                         fontSize: '14px'
                     }
                 }}
