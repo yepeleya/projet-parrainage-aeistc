@@ -240,29 +240,8 @@ const ParrainageApp = () => {
             try {
                 const newAttributions = [];
 
-                // Gestion spéciale pour ETTA (règle interne)
-                let parrainsFiltres = [...parrainsList];
-                let filleulsFiltres = [...filleulsList];
-
-                if (selectedFiliere === 'ETTA') {
-                    const koffiParrain = parrainsFiltres.find(p =>
-                        p.fullName && p.fullName.toUpperCase().includes('KOFFI') &&
-                        p.fullName.toUpperCase().includes('MOUAHET')
-                    );
-                    const kalouFilleul = filleulsFiltres.find(f =>
-                        f.fullName && f.fullName.toUpperCase().includes('KALOU') &&
-                        f.fullName.toUpperCase().includes('LINA')
-                    );
-
-                    if (koffiParrain && kalouFilleul) {
-                        newAttributions.push({ id: 1, filleul: kalouFilleul, parrains: [koffiParrain] });
-                        parrainsFiltres = parrainsFiltres.filter(p => p.id !== koffiParrain.id);
-                        filleulsFiltres = filleulsFiltres.filter(f => f.id !== kalouFilleul.id);
-                    }
-                }
-
-                const parrainsMelanges = shuffleArray(parrainsFiltres);
-                const filleulsMelanges = shuffleArray(filleulsFiltres);
+                const parrainsMelanges = shuffleArray(parrainsList);
+                const filleulsMelanges = shuffleArray(filleulsList);
 
                 if (parrainsMelanges.length >= filleulsMelanges.length) {
                     // Plus de parrains : certains filleuls auront 2 parrains
